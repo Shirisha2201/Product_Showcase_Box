@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            width: 500px;
+            height: 600px;
+            padding: 30px;
+            margin: 10px;
+            border: 3px solid grey;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px purple;
+            display: flex;
+            flex-direction: column;
+            font-family: Arial, Helvetica, sans-serif;
+            justify-content: center;
+        }
+        .watch{
+            width: 60%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        .container h3{
+            font-size: 18px;
+            margin: 0;  
+            margin-bottom: 5px;
+        }
+        .sub{
+            font-size: 14px;
+            color: grey;
+            margin-bottom: 10px;
+        }
+        .rating-row{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+        .rating{
+            background-color: #388E3C;
+            color: white;
+            padding: 3px 6px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        .count{
+            color: grey;
+        }
+        .logo{
+            width: 120px;
+            height: auto;
+        }
+        .price-row{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 5px;
+        }
+        .price{
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .old{
+            color: grey;
+            text-decoration: line-through;
+        }
+        .discount{
+            color: green;
+            font-weight: bold;
+        }
+        .offer{
+            color: green;
+            font-size: 15px;
+        }
+        .btn{
+            margin-top: auto;
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            background-color: #2874F0;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .btn:hover{
+            background-color: #1a5acb;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img class="watch" src="https://rukminim2.flixcart.com/image/612/612/xif0q/smartwatch/w/x/h/-original-imahfa7xspmxemvj.jpeg" alt="">
+        <h3>SAMSUNG Galaxy Watch6 LTE</h3>
+        <p class="sub">Graphite Strap, 44mm</p>
+        <div class="rating-row">
+        <span class="rating">4.3 ★</span>
+        <span class="count">(973)</span>
+        <img class="logo" src="https://static-assets-web.flixcart.com/fk-p-linchpin-web/fk-cp-zion/img/fa_62673a.png" alt="">
+        </div>
+        <div class="price-row">
+            <span class="price">₹18,999</span>
+            <span class="old">₹41,999</span>
+            <span class="discount">54% off</span>
+        </div>
+        <p class="offer">Bank Offer</p>
+        <button class="btn">Buy Now</button>
+    </div>
+</body>
+</html>
